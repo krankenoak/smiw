@@ -5348,6 +5348,16 @@
 	)
 	(wire
 		(pts
+			(xy 264.16 107.95) (xy 265.43 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17c72658-eecc-4d33-8889-2364b8fa24b3")
+	)
+	(wire
+		(pts
 			(xy 44.45 97.79) (xy 43.18 97.79)
 		)
 		(stroke
@@ -6435,6 +6445,16 @@
 			(type default)
 		)
 		(uuid "90e909d9-e909-415a-8221-d860124ec481")
+	)
+	(wire
+		(pts
+			(xy 264.16 105.41) (xy 265.43 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "913b5d3f-0b64-4774-ba29-35a470282292")
 	)
 	(wire
 		(pts
@@ -7896,6 +7916,16 @@
 		)
 		(uuid "bdcbef5b-4e92-49f8-b46d-72420842ecbb")
 	)
+	(label "UORXD"
+		(at 264.16 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bfeecaaf-40fc-467b-a453-55a7de65cf18")
+	)
 	(label "USB D-"
 		(at 189.23 106.68 180)
 		(effects
@@ -7965,6 +7995,16 @@
 			(justify right bottom)
 		)
 		(uuid "d6dc7d56-8c2b-4f9d-be76-5d999c4f1f07")
+	)
+	(label "UOTXD"
+		(at 264.16 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d8fb741f-8845-47d3-8804-20cd803b14cb")
 	)
 	(label "UORXD"
 		(at 241.3 107.95 0)
@@ -12645,6 +12685,88 @@
 			(project "Projekt_smiw"
 				(path "/0969a27d-5e52-4b0c-8093-78bbacbcaa35"
 					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 270.51 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ead0b5a2-4182-4606-b960-bda44ca939e3")
+		(property "Reference" "J3"
+			(at 273.05 105.4099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "UART"
+			(at 273.05 107.9499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 270.51 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 270.51 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "606eefd3-efb8-48ce-bf3e-5c2276bbff20")
+		)
+		(pin "2"
+			(uuid "82f43088-1eb9-47d8-b2e8-d96a39283b7a")
+		)
+		(instances
+			(project "Projekt_smiw"
+				(path "/0969a27d-5e52-4b0c-8093-78bbacbcaa35"
+					(reference "J3")
 					(unit 1)
 				)
 			)

@@ -4189,7 +4189,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1e539a0c-e018-439b-85b2-423e56b6a122")
-		(property "Reference" "SW1"
+		(property "Reference" "SW3"
 			(at 85.09 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4257,7 +4257,7 @@
 			)
 			(project "klawiaturka"
 				(path "/6f31acde-a091-40b7-8cc4-b5bb83c555ef"
-					(reference "SW1")
+					(reference "SW3")
 					(unit 1)
 				)
 			)
