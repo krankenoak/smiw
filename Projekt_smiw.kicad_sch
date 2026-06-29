@@ -5128,16 +5128,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 158.75) (xy 101.6 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03e7f175-4d04-4980-af61-9d98cdd913dd")
-	)
-	(wire
-		(pts
 			(xy 138.43 171.45) (xy 140.97 171.45)
 		)
 		(stroke
@@ -5388,16 +5378,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 153.67) (xy 101.6 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a31c7cf-d41c-46a4-9fdf-3de695954b11")
-	)
-	(wire
-		(pts
 			(xy 189.23 68.58) (xy 193.04 68.58)
 		)
 		(stroke
@@ -5535,16 +5515,6 @@
 			(type default)
 		)
 		(uuid "24207463-10bf-4043-90ca-f5334c921892")
-	)
-	(wire
-		(pts
-			(xy 101.6 151.13) (xy 99.06 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2563ff83-e014-4167-8f4b-2516fea4b611")
 	)
 	(wire
 		(pts
@@ -5735,16 +5705,6 @@
 			(type default)
 		)
 		(uuid "3bc6bee0-9840-4a69-a958-0f46758cff9f")
-	)
-	(wire
-		(pts
-			(xy 99.06 156.21) (xy 101.6 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c6111b9-66f0-47d5-a28b-98b9c9564955")
 	)
 	(wire
 		(pts
@@ -6298,6 +6258,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 151.13) (xy 101.6 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f1de018-144d-4bfb-9b7c-b7c708d12908")
+	)
+	(wire
+		(pts
 			(xy 45.72 85.09) (xy 45.72 83.82)
 		)
 		(stroke
@@ -6355,6 +6325,16 @@
 			(type default)
 		)
 		(uuid "84c93f05-828c-4aaf-a22f-7cc28b5bf909")
+	)
+	(wire
+		(pts
+			(xy 99.06 156.21) (xy 101.6 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84f98c6f-03a1-4c2e-9a67-1d00b1a03503")
 	)
 	(wire
 		(pts
@@ -6658,6 +6638,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 163.83) (xy 116.84 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a94f33bc-1184-454c-a0fe-40dd1548b0e5")
+	)
+	(wire
+		(pts
 			(xy 215.9 125.73) (xy 215.9 128.27)
 		)
 		(stroke
@@ -6798,6 +6788,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 158.75) (xy 101.6 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b459aa4c-ddbe-4c90-80d2-1b06d0998248")
+	)
+	(wire
+		(pts
 			(xy 114.3 166.37) (xy 116.84 166.37)
 		)
 		(stroke
@@ -6825,16 +6825,6 @@
 			(type default)
 		)
 		(uuid "ba93e076-068b-4208-8f46-a60f2311352f")
-	)
-	(wire
-		(pts
-			(xy 114.3 163.83) (xy 116.84 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "baf1d133-c490-4cd9-8a80-144f0df575bd")
 	)
 	(wire
 		(pts
@@ -6935,6 +6925,16 @@
 			(type default)
 		)
 		(uuid "cb007492-5929-46b4-9824-1bc39154aeb3")
+	)
+	(wire
+		(pts
+			(xy 99.06 153.67) (xy 101.6 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc2e79c8-782c-4987-8b83-74a6024b91c3")
 	)
 	(wire
 		(pts
@@ -7347,7 +7347,7 @@
 		(uuid "0f32bc61-d0f8-431b-b423-1d75c59824f9")
 	)
 	(label "GPIO46"
-		(at 116.84 176.53 0)
+		(at 116.84 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7367,7 +7367,7 @@
 		(uuid "10eae1f6-127a-44c2-99c7-a7ed0bd4cc42")
 	)
 	(label "GPIO36"
-		(at 116.84 166.37 0)
+		(at 116.84 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7437,12 +7437,12 @@
 		(uuid "24bbd775-3e4c-45d7-b420-12c7743c9502")
 	)
 	(label "GPIO33"
-		(at 116.84 158.75 0)
+		(at 99.06 156.21 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "25ccb026-2bea-402b-8763-b5c49ed8a94f")
 	)
@@ -7487,12 +7487,12 @@
 		(uuid "34b7d08f-6cec-4eb8-b5ab-8095611a0541")
 	)
 	(label "MTCK"
-		(at 99.06 151.13 180)
+		(at 116.84 163.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "369e2764-3bb5-4440-82c6-7ac885f9eed5")
 	)
@@ -7537,7 +7537,7 @@
 		(uuid "3f6352b5-85d9-4c6b-ab1b-00538f8ae479")
 	)
 	(label "GPIO34"
-		(at 116.84 161.29 0)
+		(at 116.84 176.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7557,7 +7557,7 @@
 		(uuid "4a7574bb-0cd9-4e3a-ba8a-d7c499472404")
 	)
 	(label "GPIO21"
-		(at 99.06 153.67 180)
+		(at 99.06 158.75 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7617,7 +7617,7 @@
 		(uuid "50ce30ff-5c0c-4ad0-b3fb-40167af3a596")
 	)
 	(label "MTDO"
-		(at 116.84 151.13 0)
+		(at 116.84 161.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7627,7 +7627,7 @@
 		(uuid "596d0656-38f8-46b6-897d-277058a1da99")
 	)
 	(label "GPIO45"
-		(at 116.84 173.99 0)
+		(at 116.84 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7697,7 +7697,7 @@
 		(uuid "72b730d4-f353-4150-a934-7555c03243a0")
 	)
 	(label "GPIO38"
-		(at 116.84 171.45 0)
+		(at 116.84 166.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7987,7 +7987,7 @@
 		(uuid "d6b9eb36-aeb3-4f65-8db3-acea9f232d9a")
 	)
 	(label "XTAL_32K_N"
-		(at 99.06 158.75 180)
+		(at 99.06 153.67 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8047,7 +8047,7 @@
 		(uuid "de9bd061-6af4-413a-bbd1-3333d4a98118")
 	)
 	(label "MTDI"
-		(at 116.84 153.67 0)
+		(at 116.84 158.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8097,7 +8097,7 @@
 		(uuid "e593340b-5d36-4c41-aade-31fa27e02531")
 	)
 	(label "GPIO35"
-		(at 116.84 163.83 0)
+		(at 116.84 173.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8127,7 +8127,7 @@
 		(uuid "f97dc3e8-8420-4859-843c-1f3765edfa33")
 	)
 	(label "XTAL_32K_P"
-		(at 99.06 156.21 180)
+		(at 99.06 151.13 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8245,7 +8245,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
 			(at 124.46 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -9025,7 +9025,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0201_0603Metric"
 			(at 148.59 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9746,7 +9746,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 246.38 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9978,7 +9978,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 246.38 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10213,7 +10213,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 246.38 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -11228,7 +11228,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 246.38 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12724,7 +12724,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
 			(at 270.51 105.41 0)
 			(hide yes)
 			(show_name no)
