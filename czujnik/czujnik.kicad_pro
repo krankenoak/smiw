@@ -76,12 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "unconnected_items|145127000|117427000|F.Cu|4|1a24fe24-9629-4570-82e9-103be331e3d8|fda464ee-02ec-4b4d-9308-884018937b04",
-          "NIE TRZEBA"
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
