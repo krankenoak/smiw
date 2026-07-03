@@ -4875,6 +4875,12 @@
 		(uuid "16c3e3d8-777a-4079-8052-647c2948aec4")
 	)
 	(junction
+		(at 27.94 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1abb99b2-3c7b-4483-b0bf-3cb6aa0c5c06")
+	)
+	(junction
 		(at 210.82 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4893,16 +4899,16 @@
 		(uuid "1ef50d1f-ee2b-46ca-929d-83d15320a0d4")
 	)
 	(junction
+		(at 27.94 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "213dcd02-b8ff-4c48-8e4c-d63377521cda")
+	)
+	(junction
 		(at 215.9 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2cab411c-fa85-4c4d-a0d2-8c29315230a2")
-	)
-	(junction
-		(at 24.13 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "34bf43b8-4152-4e3c-9d72-d0cf7d4bfcd0")
 	)
 	(junction
 		(at 240.03 46.99)
@@ -5047,6 +5053,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b518d7f2-4849-4660-b93d-c8e9b9b7e8d4")
+	)
+	(junction
+		(at 20.32 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c5c7e2e9-1ace-46d3-8b80-f5bde33fd314")
 	)
 	(junction
 		(at 213.36 34.29)
@@ -5205,16 +5217,6 @@
 			(type default)
 		)
 		(uuid "0b592551-99a0-48c2-bc3d-bc4fcab2aa40")
-	)
-	(wire
-		(pts
-			(xy 20.32 123.19) (xy 20.32 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d560e94-29d6-4cac-a5b1-04f266be8901")
 	)
 	(wire
 		(pts
@@ -5465,6 +5467,16 @@
 			(type default)
 		)
 		(uuid "2019c1f2-5ed7-482f-a40b-387de5929396")
+	)
+	(wire
+		(pts
+			(xy 20.32 127) (xy 20.32 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20310602-6862-4b85-8661-1297434a8e56")
 	)
 	(wire
 		(pts
@@ -5968,16 +5980,6 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 124.46) (xy 24.13 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62730d0e-4114-4e6c-a51b-641a07cafff2")
-	)
-	(wire
-		(pts
 			(xy 62.23 92.71) (xy 62.23 95.25)
 		)
 		(stroke
@@ -6085,6 +6087,16 @@
 			(type default)
 		)
 		(uuid "687261eb-9acf-4951-9d0a-e1caae2d048e")
+	)
+	(wire
+		(pts
+			(xy 27.94 135.89) (xy 27.94 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a36cd72-f4f4-4809-a132-15b2b3a4bd83")
 	)
 	(wire
 		(pts
@@ -6498,16 +6510,6 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 124.46) (xy 24.13 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97071af2-3437-445d-8a00-8436d462f96d")
-	)
-	(wire
-		(pts
 			(xy 215.9 40.64) (xy 229.87 40.64)
 		)
 		(stroke
@@ -6575,6 +6577,16 @@
 			(type default)
 		)
 		(uuid "a0a1550b-5098-4342-8cfb-bce6639b5aa0")
+	)
+	(wire
+		(pts
+			(xy 27.94 127) (xy 27.94 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a11df50d-c7c5-4f28-93c1-31fc0fa59a64")
 	)
 	(wire
 		(pts
@@ -6718,16 +6730,6 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 124.46) (xy 27.94 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1063ae2-52fd-4198-b429-35e9ab099fff")
-	)
-	(wire
-		(pts
 			(xy 171.45 93.98) (xy 177.8 93.98)
 		)
 		(stroke
@@ -6808,6 +6810,16 @@
 	)
 	(wire
 		(pts
+			(xy 20.32 123.19) (xy 20.32 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b663ea48-190f-411b-a489-5728133bc9db")
+	)
+	(wire
+		(pts
 			(xy 34.29 44.45) (xy 34.29 48.26)
 		)
 		(stroke
@@ -6858,7 +6870,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 123.19) (xy 27.94 124.46)
+			(xy 27.94 123.19) (xy 27.94 127)
 		)
 		(stroke
 			(width 0)
@@ -8245,7 +8257,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
 			(at 124.46 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -8288,6 +8300,85 @@
 			(project "Projekt_smiw"
 				(path "/0969a27d-5e52-4b0c-8093-78bbacbcaa35"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 24.13 127 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "10a710a4-3620-4eb2-b4ff-f6f9c1a3ecd9")
+		(property "Reference" "C14"
+			(at 24.13 123.698 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10nF"
+			(at 24.13 130.302 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 27.94 126.0348 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 24.13 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec997931-4e07-44da-abf9-73060403e6f3")
+		)
+		(pin "2"
+			(uuid "ad4a17bd-cab5-4773-a53b-bf6c3312312a")
+		)
+		(instances
+			(project "Projekt_smiw"
+				(path "/0969a27d-5e52-4b0c-8093-78bbacbcaa35"
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -9790,7 +9881,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 24.13 125.73 0)
+		(at 27.94 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9801,7 +9892,7 @@
 		(fields_autoplaced yes)
 		(uuid "74288149-39f3-417c-aed1-fa02821981f3")
 		(property "Reference" "#PWR01"
-			(at 24.13 132.08 0)
+			(at 27.94 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9812,7 +9903,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 24.13 130.81 0)
+			(at 27.94 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9822,7 +9913,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 24.13 125.73 0)
+			(at 27.94 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9833,7 +9924,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 24.13 125.73 0)
+			(at 27.94 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9844,7 +9935,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 24.13 125.73 0)
+			(at 27.94 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11883,6 +11974,85 @@
 			(project "Projekt_smiw"
 				(path "/0969a27d-5e52-4b0c-8093-78bbacbcaa35"
 					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 24.13 135.89 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c6a4875a-581b-4671-814c-ff1f0df48b92")
+		(property "Reference" "R6"
+			(at 24.13 133.858 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1M"
+			(at 23.876 138.176 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 24.13 134.112 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 24.13 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0acea333-b417-4404-a771-d27d19acfdcf")
+		)
+		(pin "1"
+			(uuid "0e9deade-82e4-471f-9981-2cc43e116464")
+		)
+		(instances
+			(project "Projekt_smiw"
+				(path "/0969a27d-5e52-4b0c-8093-78bbacbcaa35"
+					(reference "R6")
 					(unit 1)
 				)
 			)
